@@ -1,0 +1,6 @@
+{
+  "name": "Secure Auth System",
+  "description": "A secure login web app with hashed passwords, input validation, and JWT sessions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
